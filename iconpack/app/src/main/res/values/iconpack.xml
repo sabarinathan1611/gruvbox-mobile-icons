@@ -5,6 +5,8 @@
         <item>amazon</item>
         <item>angelone</item>
         <item>aurora</item>
+        <item>bitwarden</item>
+        <item>blinkit</item>
         <item>bountyrush</item>
         <item>brave</item>
         <item>browser</item>
@@ -13,15 +15,19 @@
         <item>camera</item>
         <item>canarabank</item>
         <item>cassettecat</item>
+        <item>chatgpt</item>
+        <item>chrome</item>
         <item>clock</item>
         <item>codescanner</item>
         <item>compass</item>
         <item>contacts</item>
         <item>district</item>
+        <item>dropbox</item>
         <item>duckduckgo</item>
         <item>easyshare</item>
         <item>ente</item>
         <item>fdroid</item>
+        <item>feedback</item>
         <item>fennec</item>
         <item>filemanager</item>
         <item>files</item>
@@ -34,8 +40,13 @@
         <item>gmail</item>
         <item>gold</item>
         <item>gpay</item>
+        <item>gruvboxclean</item>
+        <item>hdfcergo</item>
+        <item>health</item>
+        <item>heliboard</item>
         <item>hotstar</item>
         <item>imanager</item>
+        <item>instagram</item>
         <item>iqoocloud</item>
         <item>jellyfin</item>
         <item>leantype</item>
@@ -46,11 +57,13 @@
         <item>messages</item>
         <item>mihon</item>
         <item>msauth</item>
+        <item>music</item>
         <item>myjio</item>
         <item>netflix</item>
         <item>newpipe</item>
         <item>nextdns</item>
         <item>notes</item>
+        <item>nova</item>
         <item>ntfy</item>
         <item>obtainium</item>
         <item>paytm</item>
@@ -60,6 +73,7 @@
         <item>protonmail</item>
         <item>protonvpn</item>
         <item>qbitcontroller</item>
+        <item>rapido</item>
         <item>recorder</item>
         <item>reddit</item>
         <item>settings</item>
@@ -70,6 +84,7 @@
         <item>snapseed</item>
         <item>spotify</item>
         <item>spotube</item>
+        <item>starwalk</item>
         <item>steam</item>
         <item>strava</item>
         <item>swiggy</item>
@@ -84,6 +99,7 @@
         <item>weather</item>
         <item>whatsapp</item>
         <item>whereismytrain</item>
+        <item>youtube</item>
         <item>zepto</item>
         <item>fallback</item>
     </string-array>
@@ -92,6 +108,8 @@
         <item>Amazon</item>
         <item>Angel One</item>
         <item>Aurora Store</item>
+        <item>Bitwarden</item>
+        <item>Blinkit</item>
         <item>Bounty Rush</item>
         <item>Brave</item>
         <item>Browser</item>
@@ -100,15 +118,19 @@
         <item>Camera</item>
         <item>Canara Bank</item>
         <item>CassetteCat</item>
+        <item>ChatGPT</item>
+        <item>Chrome</item>
         <item>Clock</item>
         <item>Code Scanner</item>
         <item>Compass</item>
         <item>Contacts</item>
         <item>District</item>
+        <item>Dropbox</item>
         <item>DuckDuckGo</item>
         <item>EasyShare</item>
         <item>Ente Photos</item>
         <item>F-Droid</item>
+        <item>Feedback</item>
         <item>Fennec</item>
         <item>File Manager</item>
         <item>Files</item>
@@ -121,8 +143,13 @@
         <item>Gmail</item>
         <item>Gold</item>
         <item>Google Pay</item>
+        <item>Gruvbox Clean</item>
+        <item>HDFC ERGO</item>
+        <item>Health</item>
+        <item>HeliBoard</item>
         <item>Hotstar</item>
         <item>i Manager</item>
+        <item>Instagram</item>
         <item>iQOO Cloud</item>
         <item>Jellyfin</item>
         <item>LeanType</item>
@@ -133,11 +160,13 @@
         <item>Messages</item>
         <item>Mihon</item>
         <item>MS Auth</item>
+        <item>Music</item>
         <item>MyJio</item>
         <item>Netflix</item>
         <item>NewPipe</item>
         <item>NextDNS Manager</item>
         <item>Notes</item>
+        <item>Nova Launcher</item>
         <item>ntfy</item>
         <item>Obtainium</item>
         <item>Paytm</item>
@@ -147,6 +176,7 @@
         <item>Proton Mail</item>
         <item>Proton VPN</item>
         <item>qBit Controller</item>
+        <item>Rapido</item>
         <item>Recorder</item>
         <item>Reddit</item>
         <item>Settings</item>
@@ -157,6 +187,7 @@
         <item>Snapseed</item>
         <item>Spotify</item>
         <item>Spotube</item>
+        <item>Star Walk 2</item>
         <item>Steam</item>
         <item>Strava</item>
         <item>Swiggy</item>
@@ -171,6 +202,7 @@
         <item>Weather</item>
         <item>WhatsApp</item>
         <item>Where Is My Train</item>
+        <item>YouTube</item>
         <item>Zepto</item>
         <item>Fallback</item>
     </string-array>
