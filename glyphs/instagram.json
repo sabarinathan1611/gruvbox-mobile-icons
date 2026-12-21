@@ -1,0 +1,26 @@
+{
+  "name": "instagram",
+  "label": "Instagram",
+  "packages": [
+    "com.instagram.android"
+  ],
+  "author": "sabarinathan1611",
+  "elements": [
+    {
+      "type": "stroke",
+      "color": "fg",
+      "d": "M6.5 3 H17.5 A2.5 2.5 0 0 1 20 5.5 V18.5 A2.5 2.5 0 0 1 17.5 21 H6.5 A2.5 2.5 0 0 1 4 18.5 V5.5 A2.5 2.5 0 0 1 6.5 3 Z"
+    },
+    {
+      "type": "fill",
+      "color": "purple",
+      "d": "M12 12.6 C8.8 10.4 8 9 8 7.8 A2.1 2.1 0 0 1 12 7 A2.1 2.1 0 0 1 16 7.8 C16 9 15.2 10.4 12 12.6 Z",
+      "soft": true
+    },
+    {
+      "type": "stroke",
+      "color": "accent",
+      "d": "M8.5 17 H15.5"
+    }
+  ]
+}

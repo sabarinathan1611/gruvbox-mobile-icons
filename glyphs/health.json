@@ -1,0 +1,21 @@
+{
+  "name": "health",
+  "label": "Health",
+  "packages": [
+    "com.vivo.exhealth"
+  ],
+  "author": "sabarinathan1611",
+  "elements": [
+    {
+      "type": "stroke",
+      "color": "red",
+      "d": "M12 20.5 C5.5 16 3 12.5 3 9 A4.7 4.7 0 0 1 12 7 A4.7 4.7 0 0 1 21 9 C21 12.5 18.5 16 12 20.5 Z"
+    },
+    {
+      "type": "stroke",
+      "color": "fg",
+      "d": "M7 12 H9.3 L11 9.5 L13 14.5 L14.7 12 H17",
+      "width": 1.5
+    }
+  ]
+}

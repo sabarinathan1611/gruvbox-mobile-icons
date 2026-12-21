@@ -1,0 +1,21 @@
+{
+  "name": "chatgpt",
+  "label": "ChatGPT",
+  "packages": [
+    "com.openai.chatgpt"
+  ],
+  "author": "sabarinathan1611",
+  "elements": [
+    {
+      "type": "stroke",
+      "color": "fg",
+      "d": "M6.5 4 H17.5 A3.5 3.5 0 0 1 21 7.5 V13.5 A3.5 3.5 0 0 1 17.5 17 H11.5 L7 21 V17 H6.5 A3.5 3.5 0 0 1 3 13.5 V7.5 A3.5 3.5 0 0 1 6.5 4 Z"
+    },
+    {
+      "type": "fill",
+      "color": "aqua",
+      "d": "M12 6.8 Q12.7 9.8 15.7 10.5 Q12.7 11.2 12 14.2 Q11.3 11.2 8.3 10.5 Q11.3 9.8 12 6.8 Z",
+      "soft": true
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Gruvbox Clean: icon pack and wallpapers for Android
 
 A flat, minimal [Gruvbox](https://github.com/morhetz/gruvbox) dark theme for Android:
-**84 original icons**, four wallpapers and a lock-screen wallpaper. It works with Nova Launcher,
+**100 original icons**, four wallpapers and a lock-screen wallpaper. It works with Nova Launcher,
 Lawnchair and any launcher that supports ADW / Nova icon packs.
 
 I use it daily with **Nova Launcher** on an iQOO (vivo OriginOS, Android 16).

@@ -1,4 +1,4 @@
-# Launcher components found on the connected phone, generated 2026-11-03
+# Launcher components found on the connected phone, generated 2026-12-21
 # by scripts/build_mapping.py. Columns: component, drawable ('-' = fallback), source
 # source: launcher = launchable for owner user; manifest = other profile or alias
 app.mihon/eu.kanade.tachiyomi.ui.main.MainActivity                                                                  mihon             launcher
@@ -15,9 +15,10 @@ ch.protonvpn.android/ch.protonvpn.android.RoutingRetro                          
 ch.protonvpn.android/ch.protonvpn.android.RoutingWeather                                                            protonvpn         manifest
 ch.protonvpn.android/com.protonvpn.android.redesign.app.ui.MainActivity                                             protonvpn         manifest
 com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer                                                         vlc               launcher
-com.android.bbk.lockscreen3/com.android.bbk.lockscreen3.LockScreenActivity                                          -                 launcher
-com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity                                                     -                 launcher
+com.android.bbk.lockscreen3/com.android.bbk.lockscreen3.LockScreenActivity                                          lock              launcher
+com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity                                                     music             launcher
 com.android.camera/com.android.camera.CameraActivity                                                                camera            launcher
+com.android.chrome/com.google.android.apps.chrome.Main                                                              chrome            launcher
 com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity                                            contacts          launcher
 com.android.contacts/com.android.dialer.TwelveKeyDialer                                                             phone             launcher
 com.android.deskclock/com.android.BBKClock.Timer                                                                    clock             launcher
@@ -35,6 +36,7 @@ com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity             
 com.brave.browser/com.google.android.apps.chrome.Main                                                               brave             manifest
 com.canarabank.mobility/com.canarabank.mobility.MainActivity                                                        canarabank        launcher
 com.doubleangels.nextdnsmanagement/com.doubleangels.nextdnsmanagement.MainActivity                                  nextdns           launcher
+com.dropbox.android/com.dropbox.android.activity.DropboxBrowser                                                     dropbox           launcher
 com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher                                                    duckduckgo        launcher
 com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlack                                               duckduckgo        manifest
 com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlue                                                duckduckgo        manifest
@@ -50,9 +52,36 @@ com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.Lau
 com.google.android.calendar/com.android.calendar.AllInOneActivity                                                   gcalendar         launcher
 com.google.android.gm/com.google.android.gm.ConversationListActivityGmail                                           gmail             launcher
 com.google.android.gm/com.google.android.gm.ConversationListActivityGoogleMail                                      gmail             manifest
-com.hdfcergo.here/com.hdfcergo.here.MainActivityAlias                                                               -                 launcher
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity                              youtube           launcher
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon1Activity                             youtube           manifest
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon2Activity                             youtube           manifest
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon3Activity                             youtube           manifest
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon4Activity                             youtube           manifest
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon5Activity                             youtube           manifest
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon6Activity                             youtube           manifest
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon7Activity                             youtube           manifest
+com.grofers.customerapp/com.grofers.customerapp.CHRISTMAS                                                           blinkit           launcher
+com.grofers.customerapp/com.grofers.customerapp.DEFAULT                                                             blinkit           manifest
+com.grofers.customerapp/com.grofers.customerapp.HFS                                                                 blinkit           manifest
+com.hdfcergo.here/com.hdfcergo.here.MainActivityAlias                                                               hdfcergo          launcher
+com.instagram.android/com.instagram.android.InternalLauncher                                                        instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity                                                instagram         launcher
+com.instagram.android/com.instagram.android.activity.MainTabActivity.bipSplashSmokeTest                             instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.felipe                                         instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.flame                                          instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.floral                                         instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.haruko                                         instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.humberto                                       instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.kpop                                           instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.metal                                          instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.neon                                           instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.ricky                                          instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.slime                                          instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.throwback                                      instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.uzo                                            instagram         manifest
+com.instagram.android/com.instagram.android.activity.MainTabActivity.zipeng                                         instagram         manifest
 com.iqoo.website/com.vivo.website.activity.SplashActivity                                                           browser           launcher
-com.iqoo.website/com.vivo.website.feedback.HotQuestionEntry                                                         browser           manifest
+com.iqoo.website/com.vivo.website.feedback.HotQuestionEntry                                                         browser           launcher
 com.jio.myjio/com.jio.myjio.dashboard.activities.SplashActivity                                                     myjio             launcher
 com.jio.myjio/com.jio.myjio.dashboard.activities.SplashActivityAlias                                                myjio             manifest
 com.jio.myjio/com.jio.myjio.dashboard.activities.SplashActivityAlias1                                               myjio             manifest
@@ -61,6 +90,7 @@ com.joyalukkas.mcstaging.twa/com.joyalukkas.mcstaging.twa.MainActivity          
 com.leanbitlab.leantype/helium314.keyboard.settings.SettingsActivity                                                leantype          manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity                                                    letterboxd        launcher
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_acrossthespiderverse                          letterboxd        manifest
+com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_backrooms                                     letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_barbie                                        letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_blackchristmas                                letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_blackswan                                     letterboxd        manifest
@@ -71,9 +101,11 @@ com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_dreambig  
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_greenroom                                     letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_horrorville                                   letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_intothespiderverse                            letterboxd        manifest
+com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_lalaland                                      letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_legobatman                                    letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_littlemisssunshine                            letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_mysteriousskin                                letterboxd        manifest
+com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_obsession                                     letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_oppenheimer                                   letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_prettyinpink                                  letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_pride                                         letterboxd        manifest
@@ -88,13 +120,32 @@ com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_theneondem
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_therewillbeblood                              letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_thewolfofsnowhollow                           letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_twilight                                      letterboxd        manifest
+com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_valentines                                    letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_whitechristmas                                letterboxd        manifest
 com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_whitesquall                                   letterboxd        manifest
+com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconLiquidGlass                                                      simpmusic         launcher
+com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconMinimalismDark                                                   simpmusic         manifest
+com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconMinimalismLight                                                  simpmusic         manifest
+com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconOldSchool                                                        simpmusic         manifest
+com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconPixel                                                            simpmusic         manifest
 com.maxrave.simpmusic/com.maxrave.simpmusic.MainActivity                                                            simpmusic         launcher
 com.msf.angelmobile/com.angelbroking.spark.common.MainActivity                                                      angelone          launcher
 com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity                                         netflix           launcher
 com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewTabletActivity                                   netflix           manifest
 com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity                                     snapseed          launcher
+com.openai.chatgpt/com.openai.chatgpt.MainActivity                                                                  chatgpt           launcher
+com.rapido.passenger/com.rapido.passenger.ChristmasAlias                                                            rapido            manifest
+com.rapido.passenger/com.rapido.passenger.CloneDefaultAlias                                                         rapido            manifest
+com.rapido.passenger/com.rapido.passenger.CricketAlias                                                              rapido            manifest
+com.rapido.passenger/com.rapido.passenger.DefaultAlias                                                              rapido            launcher
+com.rapido.passenger/com.rapido.passenger.DiscountAlias                                                             rapido            manifest
+com.rapido.passenger/com.rapido.passenger.DiwaliAlias                                                               rapido            manifest
+com.rapido.passenger/com.rapido.passenger.FlagAlias                                                                 rapido            manifest
+com.rapido.passenger/com.rapido.passenger.HoliAlias                                                                 rapido            manifest
+com.rapido.passenger/com.rapido.passenger.NavratriAlias                                                             rapido            manifest
+com.rapido.passenger/com.rapido.passenger.NewYearAlias                                                              rapido            manifest
+com.rapido.passenger/com.rapido.passenger.OfferAlias                                                                rapido            manifest
+com.rapido.passenger/com.rapido.passenger.ValentineAlias                                                            rapido            manifest
 com.reddit.frontpage/launcher.alien_blue                                                                            reddit            manifest
 com.reddit.frontpage/launcher.amazedoge                                                                             reddit            manifest
 com.reddit.frontpage/launcher.astronaut                                                                             reddit            manifest
@@ -117,7 +168,7 @@ com.reddit.frontpage/launcher.vaporwave                                         
 com.reddit.frontpage/launcher.vitruvian                                                                             reddit            manifest
 com.reddit.frontpage/launcher.wallstreet                                                                            reddit            manifest
 com.reddit.frontpage/launcher.worldcup2026                                                                          reddit            manifest
-com.sabari.gruvboxclean/com.sabari.gruvboxclean.MainActivity                                                        -                 launcher
+com.sabari.gruvboxclean/com.sabari.gruvboxclean.MainActivity                                                        gruvboxclean      launcher
 com.secuso.privacyFriendlyCodeScanner/com.secuso.privacyfriendlycodescanner.qrscanner.ui.activities.SplashActivity  codescanner       launcher
 com.spotify.music/com.spotify.music.MainActivity                                                                    spotify           launcher
 com.spotify.music/com.spotify.music.main.AppIconEmeraldGreen                                                        spotify           manifest
@@ -137,8 +188,9 @@ com.strava/com.strava.SplashActivityStickerIcon                                 
 com.strava/com.strava.SplashActivityTealIcon                                                                        strava            manifest
 com.strava/com.strava.SplashActivityTrophyIcon                                                                      strava            manifest
 com.strava/com.strava.SplashActivityXomIcon                                                                         strava            manifest
-com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler                                               -                 launcher
+com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler                                               nova              launcher
 com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity                    steam             launcher
+com.vitotechnology.StarWalk2Free/com.google.firebase.MessagingUnityPlayerActivity                                   starwalk          launcher
 com.vivo.appstore/com.vivo.appstore.activity.LaunchActivity                                                         vappstore         launcher
 com.vivo.appstore/com.vivo.appstore.desktopfolder.DesktopFolderNewAppActivity                                       vappstore         manifest
 com.vivo.appstore/com.vivo.appstore.desktopfolder.DesktopFolderNewGameActivity                                      vappstore         manifest
@@ -146,8 +198,8 @@ com.vivo.browser/com.vivo.browser.BrowserActivity                               
 com.vivo.calculator/com.android.bbkcalculator.Calculator                                                            calculator        launcher
 com.vivo.compass/com.vivo.compass.CalibrationActivity                                                               compass           launcher
 com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity                                                 easyshare         launcher
-com.vivo.exhealth/com.vivo.health.main.activity.GuideActivity                                                       -                 launcher
-com.vivo.feedback/com.vivo.feedback.feedback.complain.ComplainActivity                                              -                 launcher
+com.vivo.exhealth/com.vivo.health.main.activity.GuideActivity                                                       health            launcher
+com.vivo.feedback/com.vivo.feedback.feedback.complain.ComplainActivity                                              feedback          launcher
 com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity                                                      gallery           launcher
 com.vivo.game/com.vivo.game.gamespace.ui.GameSpaceSplashActivity                                                    gamecenter        launcher
 com.vivo.imanager/com.iqoo.secure.MainActivity                                                                      imanager          launcher
@@ -172,6 +224,7 @@ com.whatsapp/com.whatsapp.AppIcon13                                             
 com.whatsapp/com.whatsapp.AppIcon14                                                                                 whatsapp          manifest
 com.whatsapp/com.whatsapp.Main                                                                                      whatsapp          launcher
 com.whereismytrain.android/com.whereismytrain.view.activities.MainPagerActivity                                     whereismytrain    launcher
+com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity                                                                bitwarden         launcher
 com.zeptoconsumerapp/com.zeptoconsumerapp.APP_ICON_CAMPAIGN_1                                                       zepto             manifest
 com.zeptoconsumerapp/com.zeptoconsumerapp.APP_ICON_CAMPAIGN_2                                                       zepto             manifest
 com.zeptoconsumerapp/com.zeptoconsumerapp.MainActivity                                                              zepto             launcher
@@ -179,6 +232,8 @@ com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity         
 de.tutao.tutanota/de.tutao.tutanota.MainActivity                                                                    tuta              launcher
 dev.bartuzen.qbitcontroller/dev.bartuzen.qbitcontroller.MainActivity                                                qbitcontroller    launcher
 dev.imranr.obtainium.fdroid/dev.imranr.obtainium.MainActivity                                                       obtainium         launcher
+helium314.keyboard/helium314.keyboard.settings.SettingsActivity                                                     heliboard         launcher
+in.amazon.mShop.android.shopping/com.amazon.mShop.amazonaccess.AmazonAccessHomeActivityAlias                        amazon            manifest
 in.amazon.mShop.android.shopping/com.amazon.mShop.amazonbazaar.AmazonBazaarHomeActivityAlias                        amazon            manifest
 in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias                              amazon            manifest
 in.amazon.mShop.android.shopping/com.amazon.mShop.amazonpay.AmazonPayHomeActivityAlias                              amazon            launcher
@@ -208,6 +263,8 @@ net.one97.paytm/net.one97.paytm.alias_icon_stage3                               
 net.one97.paytm/net.one97.paytm.alias_icon_stage4                                                                   paytm             manifest
 net.one97.paytm/net.one97.paytm.landingpage.activity.AJRMainActivity                                                paytm             manifest
 net.thunderbird.android/net.thunderbird.app.common.MainActivity                                                     thunderbird       launcher
+org.fdroid.fdroid/org.fdroid.IconActivity                                                                           fdroid            launcher
+org.fdroid.fdroid/org.fdroid.IconCalculatorActivity                                                                 fdroid            manifest
 org.fdroid.fdroid/org.fdroid.fdroid.panic.CalculatorActivity                                                        fdroid            manifest
 org.fdroid.fdroid/org.fdroid.fdroid.views.main.MainActivity                                                         fdroid            launcher
 org.forkgram.classic/org.telegram.messenger.AdaptiveIcon                                                            forkgram          manifest

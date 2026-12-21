@@ -1,0 +1,26 @@
+{
+  "name": "nova",
+  "label": "Nova Launcher",
+  "packages": [
+    "com.teslacoilsw.launcher"
+  ],
+  "author": "sabarinathan1611",
+  "elements": [
+    {
+      "type": "stroke",
+      "color": "fg",
+      "d": "M3 11.5 L12 3.5 L21 11.5"
+    },
+    {
+      "type": "stroke",
+      "color": "fg",
+      "d": "M5.5 9.5 V20 H18.5 V9.5"
+    },
+    {
+      "type": "fill",
+      "color": "accent",
+      "d": "M12.00 11.20 L12.78 13.12 L14.85 13.27 L13.29 14.62 L13.77 16.63 L12.00 15.55 L10.23 16.63 L10.71 14.62 L9.15 13.27 L11.22 13.12 Z",
+      "soft": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "blinkit",
+  "label": "Blinkit",
+  "packages": [
+    "com.grofers.customerapp"
+  ],
+  "author": "sabarinathan1611",
+  "elements": [
+    {
+      "type": "stroke",
+      "color": "yellow",
+      "d": "M7 10 L10.3 4"
+    },
+    {
+      "type": "stroke",
+      "color": "yellow",
+      "d": "M17 10 L13.7 4"
+    },
+    {
+      "type": "stroke",
+      "color": "fg",
+      "d": "M3 10 H21 L19.2 19.2 A1.6 1.6 0 0 1 17.6 20.5 H6.4 A1.6 1.6 0 0 1 4.8 19.2 Z"
+    },
+    {
+      "type": "stroke",
+      "color": "green",
+      "d": "M9.3 14 V16.7"
+    },
+    {
+      "type": "stroke",
+      "color": "green",
+      "d": "M14.7 14 V16.7"
+    }
+  ]
+}
